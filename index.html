@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JuSep. | Portofolio</title>
+
+  <style>
+    :root {
+      --bg: #fff;
+      --text: #000;
+      --gray: #555;
+      --accent: #000;
+      --radius: 14px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      padding: 50px 20px;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: auto;
+      text-align: center;
+    }
+
+    /* FOTO PROFIL BESAR HD */
+    .profile-wrapper {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 20px;
+    }
+
+    .profile-img {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid #000;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+      image-rendering: -webkit-optimize-contrast;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .profile-img:hover {
+      transform: scale(1.03);
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.25);
+    }
+
+    .logo {
+      font-size: 2.6rem;
+      font-weight: 700;
+      color: var(--accent);
+      letter-spacing: 1px;
+      margin-bottom: 10px;
+    }
+
+    .tagline {
+      color: var(--gray);
+      margin-bottom: 40px;
+      font-size: 1rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 28px;
+    }
+
+    .card {
+      background: #f8f8f8;
+      border: 1px solid #ddd;
+      border-radius: var(--radius);
+      overflow: hidden;
+      transition: all 0.3s ease;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+    }
+
+    .card img {
+      width: 100%;
+      height: 230px;
+      object-fit: cover;
+      background-color: #eee;
+    }
+
+    .card-body {
+      padding: 16px;
+      text-align: left;
+    }
+
+    .card-title {
+      font-size: 1.1rem;
+      font-weight: 600;
+      margin-bottom: 8px;
+      color: var(--accent);
+    }
+
+    .desc {
+      color: var(--gray);
+      font-size: 0.9rem;
+      margin-bottom: 12px;
+      line-height: 1.5;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      text-decoration: none;
+      color: #fff;
+      background: var(--accent);
+      padding: 8px 14px;
+      border-radius: var(--radius);
+      font-weight: 600;
+      font-size: 0.9rem;
+      transition: all 0.3s ease;
+    }
+
+    .btn:hover {
+      background: #333;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--gray);
+      margin-top: 60px;
+      font-size: 0.85rem;
+    }
+
+    @media (max-width: 600px) {
+      .logo { font-size: 2rem; }
+      .profile-img { width: 140px; height: 140px; }
+      .card img { height: 200px; }
+    }
+  </style>
+
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+</head>
+
+<body>
+  <div class="container">
+    <div class="profile-wrapper">
+      <img src="zan.jpg" alt="Foto Profil" class="profile-img">
+    </div>
+
+    <div class="logo">Hamzanwadi</div>
+    <div class="tagline">S1 Informatika | Web, Software & Database Management</div>
+
+    <div class="grid">
+      <!-- Proyek 1 -->
+      <div class="card">
+        <img src="pengaduan.png" alt="Proyek 4">
+        <div class="card-body">
+          <div class="card-title">Website Pengaduan Masyarakat Desa Lendang Nangka.</div>
+          <div class="desc"> Platform resmi untuk pengaduan masyarakat yang memungkinkan warga Desa Lendang Nangka menyampaikan keluhan, masukan, atau saran secara mudah dan langsung kepada pihak desa. </div>
+          <a href="https://sistem-pengaduan-masyarakat-henna.vercel.app/" target="_blank" class="btn">
+            <i class="bx bxs-folder-open"></i> Lihat Proyek
+          </a>
+        </div>
+      </div>
+
+      <!-- Proyek 2 -->
+      <div class="card">
+        <img src="edukasi.png" alt="Proyek 1">
+        <div class="card-body">
+          <div class="card-title">Website Edukasi Belajar</div>
+          <div class="desc">Platform pembelajaran interaktif berbasis web yang dirancang untuk membantu siswa memahami materi pelajaran secara mudah dan menyenangkan.</div>
+          <a href="https://edukasibelajarsdn6masbagekutara.vercel.app/" target="_blank" class="btn">
+            <i class="bx bxs-folder-open"></i> Lihat Proyek
+          </a>
+        </div>
+      </div>
+
+      <!-- Proyek 3 -->
+      <div class="card">
+        <img src="keselet.png" alt="Proyek 2">
+        <div class="card-body">
+          <div class="card-title">Website Profil Desa Keselet</div>
+          <div class="desc">Website informatif yang menampilkan profil lengkap Desa Keselet, mulai dari potensi wilayah, data penduduk, berita terbaru, hingga informasi yang diperlukan.</div>
+          <a href="https://profildesakeselet.vercel.app/" target="_blank" class="btn">
+            <i class="bx bxs-folder-open"></i> Lihat Proyek
+          </a>
+        </div>
+      </div>
+
+      <!-- Proyek 4 -->
+      <div class="card">
+        <img src="bio.png" alt="Proyek 3">
+        <div class="card-body">
+          <div class="card-title">Website Link Produk</div>
+          <div class="desc">Halaman bio link yang menampilkan semua tautan penting dalam satu tempat.</div>
+          <a href="https://jusep-lyart.vercel.app/" target="_blank" class="btn">
+            <i class="bx bxs-folder-open"></i> Lihat Proyek
+          </a>
+        </div>
+      </div>
+
+      <!-- Proyek 5 -->
+      <div class="card">
+        <img src="lan.png" alt="Proyek 3">
+        <div class="card-body">
+          <div class="card-title">Proyek Lainnya</div>
+          <div class="desc">Kumpulan proyek pengembangan web dan aplikasi yang sedang dalam tahap pengerjaan atau belum dihosting secara publik. 
+                            Berisi berbagai konsep dan prototipe yang menunjukkan kemampuan desain, pengembangan, dan kreativitas dalam membangun sistem digital.</div>
+          <a href="https://drive.google.com/drive/folders/12R6hSFmXTHJ_X_51kMuNGmwjFcxFdUO6?usp=drive_link" target="_blank" class="btn">
+            <i class="bx bxs-folder-open"></i> Lihat Proyek
+          </a>
+        </div>
+      </div>
+
+      <!-- Proyek 6 -->
+      <div class="card">
+        <img src="ser.png" alt="Proyek 3">
+        <div class="card-body">
+          <div class="card-title">Sertifikat</div>
+          <div class="desc">Kumpulan semua sertifikat yang telah di dapatkan.</div>
+          <a href="https://drive.google.com/drive/folders/105qBcrJHbWWgTzimZ7uf2RdgYYoFHanR" target="_blank" class="btn">
+            <i class="bx bxs-folder-open"></i> Lihat Proyek
+          </a>
+        </div>
+      </div>
+    </div>
+
+    
+
+    <footer>© 2025 Hamzanwadi. All rights reserved.</footer>
+  </div>
+</body>
+</html>
